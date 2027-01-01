@@ -1,10 +1,11 @@
 # DynaTools
 
-## Jarvis fürs Handy
+| Seite | Was ist da |
+| --- | --- |
+| [dynathereal.github.io/DynaTools](https://dynathereal.github.io/DynaTools/) | Jarvis fürs Handy: chatten, Bildschirm live sehen, Mitteilungen |
+| [dynathereal.github.io/DynaTools/Download](https://dynathereal.github.io/DynaTools/Download/) | DynaTools für Windows herunterladen |
 
-Die Handy-App von Jarvis liegt in [`jarvis/`](jarvis). Sie verbindet dein Handy mit Jarvis am PC: chatten, Bildschirm live sehen, Mitteilungen.
-
-- `jarvis/index.html` ist die fertige App.
-- `jarvis/quelle/` ist der Quellcode. Bauen: `python3 jarvis/quelle/bau.py <zielordner>`.
-
-DynaTools für Windows: [herunterladen](https://github.com/DynaTheReal/Glass-Suite/releases/latest/download/DynaTools-Setup.exe)
+- `index.html`, `sw.js`, `manifest.webmanifest`, `icon-*.png`: die fertige Handy-App.
+- `Download/index.html`: die Download-Seite.
+- `jarvis/`: dieselbe Handy-App unter der alten Adresse, damit schon eingerichtete Handys verbunden bleiben. Nicht löschen.
+- `jarvis/quelle/`: Quellcode der Handy-App. Nach jeder Änderung zweimal bauen: `bau.py` nach `.` und nach `jarvis`.
